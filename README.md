@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Miguel Martinez
 
-<!--
-**miguelmara11/miguelmara11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🚀 Sobre mí
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Desarrollador apasionado en tecnología, con experiencia en C++, Java, Python, JavaScript, HTML, CSS. Me gusta crear soluciones eficientes y útiles a problemas reales.
+
+---
+
+## 🛠️ Tecnologías
+
+- Python, JavaScript, TypeScript
+- Linux, C++, Java
+
+## 🤝 Contacto
+
+- Email: martinezmiguel308@gmail.com
+- Celular: +57 3144604938
+
+
